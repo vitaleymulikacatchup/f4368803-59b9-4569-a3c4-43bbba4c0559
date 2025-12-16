@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans;
+  }
+}
+
+@layer components {
+  .gradient-bg {
+    background: linear-gradient(135deg, #E8E8E8 0%, #F5F5F5 100%);
+  }
+  
+  .purple-gradient {
+    background: linear-gradient(135deg, #B565A7 0%, #D084C8 100%);
+  }
+  
+  .yellow-gradient {
+    background: linear-gradient(135deg, #F5D547 0%, #F9E071 100%);
+  }
+}
